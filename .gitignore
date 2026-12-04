@@ -1,0 +1,87 @@
+# ============================================================
+# 电商智能客服系统 (gange) —— Git 忽略规则
+# ============================================================
+
+# ---------- Python 运行时产物 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# ---------- 敏感配置（绝对不能提交）----------
+# .env 含 LLM_API_KEY、数据库密码、中台地址
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.yml
+secrets.yaml
+
+# ---------- IDE / 编辑器 ----------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------- 测试与覆盖率 ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ---------- 类型检查 / 格式化缓存 ----------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+
+# ---------- 项目本地临时脚本 ----------
+# 开发期用于起服务 / 探接口的一次性脚本，不进版本库
+_dev_*.py
+_dev_*.log
+*.log
+*.sqlite3
+*.db
+
+# ---------- 个人笔记 / 本地草稿 ----------
+# 面试指南等说明文档按需保留，这里只忽略临时草稿
+*_draft.md
+_draft/
+notes/
